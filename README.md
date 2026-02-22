@@ -1,16 +1,27 @@
-# focus_timer_app
+# 🎯 Focus Timer
 
-A new Flutter project.
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Status](https://img.shields.io/badge/status-nonactive-brightgreen)
+![Platform](https://img.shields.io/badge/platform-mobile-orange)
 
-## Getting Started
+> Aplikasi timer sederhana untuk meningkatkan fokus dan produktivitas dengan metode Pomodoro dan berbagai pilihan durasi.
 
-This project is a starting point for a Flutter application.
+## ✨ Fitur Unggulan
 
-A few resources to get you started if this is your first Flutter project:
+| Fitur | Keterangan |
+|-------|------------|
+| ⏰ **3 Mode Durasi** | 25 menit (Pomodoro standar), 45 menit (fokus panjang), 60 menit (maraton) |
+| 🔄 **Tombol Restart** | Reset timer kapan saja |
+| ⏯️ **Kontrol Mudah** | Play, pause, dan reset dalam satu klik |
+| 📱 **Responsive Design** | Bisa dipake di HP, tablet, dan laptop |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎮 Preview
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Tampilan Utama](assets/screenshot/ss.png)
+
+## 🚧 Rencana Pengembangan
+
+- [ ] Tambah mode dark/light theme
+- [ ] Simpan history fokus harian
+- [ ] Progress bar visual
+- [ ] Shortcut keyboard (spasi untuk play/pause)
